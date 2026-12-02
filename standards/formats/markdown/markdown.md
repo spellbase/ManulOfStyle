@@ -1,4 +1,4 @@
-# Technical Text Formatting in Markdown
+# Modular Authoring Norms for Users and LLMs. Technical Text Formatting in Markdown
 
 ## Document title
 

@@ -1,4 +1,4 @@
-# Extensible Manual of Style for Technical Publications. Prescriptive Content Information Types
+# Modular Authoring Norms for Users and LLMs. Prescriptive Content Information Types
 
 ## About This Document
 

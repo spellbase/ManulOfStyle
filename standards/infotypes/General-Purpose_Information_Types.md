@@ -1,4 +1,4 @@
-﻿# General-Purpose Information Types
+﻿# Modular Authoring Norms for Users and LLMs. General-Purpose Information Types
 
 ## About This Document
 

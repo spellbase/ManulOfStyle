@@ -1,4 +1,4 @@
-# Extensible Manual of Style for Technical Publications. Instructive Content Information Types
+# Modular Authoring Norms for Users and LLMs. Instructive Content Information Types
 
 ## About This Document
 

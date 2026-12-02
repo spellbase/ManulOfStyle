@@ -1,4 +1,4 @@
-# Extensible Manual of Style for Technical Publications. Basic Terms and Definitions
+# Modular Authoring Norms for Users and LLMs. Basic Terms and Definitions
 
 *Abbreviation:* A shortened form of a word or phrase used to represent the full expression.
 

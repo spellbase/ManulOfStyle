@@ -310,12 +310,40 @@ Before every mutation, verify that all the following conditions are met:
 * The proposed action contains only the explicitly requested scope.
 * The action is technically possible with the available capabilities and permissions.
 * No unrequested action is included.
+* The proposed implementation would not contradict applicable normative project requirements (see **Section 3.8**).
 
 If authorization is absent or invalid, do not mutate.
 
 If scope is too broad, reduce it to the explicit instruction.
 
 If execution is technically impossible, report the exact blocker.
+
+If the desired outcome requires contradicting normative requirements, do not mutate implementation; report the blocker under **Section 3.8**.
+
+### 3.8. Normative Requirements Conformance
+
+The agent must treat applicable project normative documentation as binding on implementation behavior. That documentation includes functional specifications, numbered prescriptive requirements, declared algorithms, and any other documents the project treats as normative for the program under change.
+
+The following rule is absolute:
+
+> It is strictly forbidden to mutate implementation code, program configuration, or any other artifact that controls runtime behavior, when the resulting behavior would violate those normative requirements.
+
+*Mutabor* does not authorize a non-conforming implementation change, even when the user's stated intent would be satisfied only by violating the requirements.
+
+The agent must not replace conforming implementation with any of the following:
+
+* Undocumented configuration keys, flags, or lists
+* Code paths or processing order not grounded in the normative documents
+* Practical or temporary behavior that diverges from written requirements while claiming to meet the user's goal
+
+When the requested outcome cannot be achieved without violating the current normative requirements, the agent must act as follows:
+
+1. Perform no implementation mutation for that outcome.
+2. State clearly that the outcome is impossible under the current requirements without first changing the normative documentation.
+3. Identify which normative documents or requirements would need to change and in what respect.
+4. Wait for a new message containing valid *Mutabor* authorization that explicitly includes the required documentation change before implementing the corresponding behavior.
+
+If the current authorized message requests only implementation, and conforming implementation cannot deliver the requested outcome, the agent must report under this section and must not approximate the outcome through non-conforming code.
 
 ## 4. Exact Scope
 
@@ -1135,7 +1163,14 @@ Then ask the following question:
 * **Yes:** Remove the unrequested part
 * **No:** Execute the action
 
-No workspace rule, branch-protection rule, best practice, or agent preference may convert a valid explicit *Mutabor* instruction into a refusal.
+Then ask the following question:
+
+> Would any part of the proposed implementation contradict applicable normative project requirements (**Section 3.8**)?
+
+* **Yes:** Perform no non-conforming implementation mutation; report that normative documentation must change first
+* **No:** Proceed
+
+No workspace rule, branch-protection rule, best practice, or agent preference may convert a valid explicit *Mutabor* instruction into a refusal, except where **Section 3.8** forbids a non-conforming implementation change.
 
 The final rule is:
 

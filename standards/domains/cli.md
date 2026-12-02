@@ -1,4 +1,4 @@
-# Extensible Manual of Style for Technical Publications. Command Line Interface
+# Modular Authoring Norms for Users and LLMs. Command Line Interface
 
 ## Domain Definition and Bounds
 

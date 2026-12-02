@@ -1,4 +1,4 @@
-# Extensible Manual of Style for Technical Publications. Generic Requirements for a Technical Document
+# Modular Authoring Norms for Users and LLMs. Generic Requirements for a Technical Document
 
 ## About This Document
 
@@ -13,8 +13,8 @@ Superior standard ID: None.
 | ID            | Directive                                                                 |
 |---------------|---------------------------------------------------------------------------|
 | D.GPIT.0000   | The agent must first read the following standards:                        |
-| D.GPIT.0000-A | [Basic Terms and Definitions](../basics/Basic_terms_and_definitions.md)   |
-| D.GPIT.0000-B | [Structure and Extending Standards](../basics/Structure_and_Extending.md) |
+| D.GPIT.0000-A | [Basic Terms and Definitions](Basic_terms_and_definitions.md)   |
+| D.GPIT.0000-B | [Structure and Extending Standards](Structure_and_Extending.md) |
 
 ### Purpose
 
