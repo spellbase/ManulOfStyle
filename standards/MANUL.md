@@ -1,4 +1,4 @@
-# Extensible Manual of Style for Technical Publications. Overview and Usage Guide
+# Modular Authoring Norms for Users and LLMs. Overview and Usage Guide
 
 ## Overview
 
