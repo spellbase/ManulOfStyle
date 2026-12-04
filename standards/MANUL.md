@@ -2,125 +2,107 @@
 
 ## Overview
 
-The Extensible Manual of Style for Technical Publications (MANUL) is a set of interconnected standards for writing and reviewing technical texts. MANUL is intended for technical writers and technical communication engineers. Technical writers can apply MANUL directly to their texts. Technical communication engineers can combine and customize MANUL standards for their workgroups and use the resulting standards in skills for AI agents.
+The Extensible Manual of Style for Technical Publications (MANUL) is a set of interconnected standards for writing and reviewing technical texts. MANUL is intended for technical writers and technical communication engineers.
 
-This guide covers the following subjects:
-
-- Requirements
-- Information Types
-- Assembly of Local Standards
-- Customization of MANUL
-- Application of MANUL
-- Development of MANUL
+Authors can combine and customize MANUL standards to produce a *local standard* for their workgroup. The same *local standard* can govern human writing and review, agentic writing and review, and formal verification using linters.
 
 ## Requirements
 
-Conventional manuals of style devote much of their content to lyrical explanations of why authors should write good texts and avoid writing poor ones. The actual rules are often vague and ambiguous, leaving much room for interpretation. Conventional manuals of style also prescribe certain words and *sentence patterns* and condemn others. Once published, a conventional manual of style is treated as a sacred text, like the Bible.
+Conventional manuals of style devote much of their content to lyrical explanations of why authors should write good texts and avoid writing poor ones. The actual rules are often vague and ambiguous, leaving much room for interpretation. Once published, a conventional manual of style is treated as a sacred text, like the Bible.
 
-MANUL consists of granular *requirements*, each with a unique identifier. Compliance with a MANUL *requirement* can be assessed against a particular text either formally or through a well-defined judgment. The following table gives an example of a *requirement* governing pronoun references.
+MANUL consists of granular *requirements*, each with a unique identifier. Compliance with each *requirement* can be assessed either formally or through a well-defined judgment. Unique identifiers allow human reviewers, AI agents, and linters to refer unambiguously to the same *requirements*. The following table gives an example.
 
 | ID          | Requirement                                                                              |
-| ----------- | ---------------------------------------------------------------------------------------- |
+|-------------|------------------------------------------------------------------------------------------|
 | R.GRTD.1110 | Pronouns must refer only to subjects explicitly mentioned earlier in the same paragraph. |
 
-To check compliance with *requirement* R.GRTD.1110, a reviewer establishes which subject a pronoun refers to. The reviewer then checks whether the subject is explicitly mentioned earlier in the same paragraph. If the paragraph violates the *requirement*, the reviewer can report the violation by its identifier.
+Some MANUL *requirements* can be checked entirely formally. For instance, a linter can verify compliance with R.FMDN.0010, which requires the document title to be formatted as a level-one Markdown heading.
 
-Some MANUL *requirements* can be checked entirely formally. For instance, *requirement* R.MDFT.0010 specifies the Markdown heading level for the document title. A linter can determine whether the document title is formatted as a level-one heading by analyzing the Markdown markup. *Requirements* of this kind do not require an interpretation of the meaning of the text.
-
-A MANUL standard also contains uniquely identified *directives*, examples, and *extension points* as applicable. *Directives* explain how to comply with *requirements*. Examples demonstrate the application of *requirements* and *directives*. *Extension points* identify where further specialization is needed. The granular structure makes MANUL suitable for human writing and review, agentic writing, and linting.
+A MANUL standard can also contain uniquely identified *directives*, examples, and *extension points*. *Directives* explain how to comply with *requirements*, while *extension points* identify where a standard can be extended.
 
 ## Information Types
 
-An *information type* is a category of text intended to present a certain type of subject from a certain type of aspect. Modern component-based writing relies on *information types*. The use of the same *information type* for parallel subjects allows readers to find corresponding information in corresponding parts of the text. MANUL therefore treats *information types* as a fundamental principle of technical writing.
+An *information type* is a category of text intended to describe subjects of a particular kind with respect to a particular aspect. Modern component-based writing relies on *information types* to ensure that readers can find corresponding information in corresponding parts of the text.
 
-MANUL specifies a template for an *information type*. The template identifies the constituent parts of the text snippet, referred to as *rubrics*. The template specifies the content, order, mandatory status, and multiplicity of the *rubrics*. The template also prescribes *sentence patterns* where applicable. These properties make it possible to verify whether a text snippet conforms to the *information type* used to represent its subject.
+MANUL specifies *information types* through templates. Each template defines the content, order, mandatory status, and multiplicity of its constituent parts, referred to as *rubrics*. Where applicable, the template also prescribes *sentence patterns*.
 
-MANUL does not prescribe which *information types* an author must use in a particular document. The author chooses *information types* according to the information needs of the *target audience*. Once an author has chosen an *information type* to describe a subject from a certain aspect, the author uses the same *information type* for parallel subjects described from that aspect.
+Authors choose *information types* according to the information needs of the *target audience*. Parallel subjects described with respect to the same aspect must be represented using the same *information type*.
 
 ## Assembly of Local Standards
 
-A *local standard* is a set of MANUL standards selected for the needs of a particular author or workgroup and customized as needed. MANUL addresses technical writing along several axes. An author can combine standards along these axes according to the characteristics of the documents the author produces. The axes of MANUL and their scope are described in the table below.
+MANUL standards address technical writing along several axes. Authors combine and customize standards according to the characteristics of their documents.
 
-| Axis                       | Scope                                                                                                                        |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| General writing principles | Development of comprehensible technical texts, from word choice to document-wide narratives                                  |
-| Information types          | Structuring of descriptive, instructive, and prescriptive content                                                            |
-| Subject domains            | Documentation of domains such as command-line programs, graphical user interfaces, mobile applications, and back-end systems |
-| Text formats               | Formatting of technical texts in formats such as Markdown and DITA                                                           |
-| Natural languages          | Specialization of writing rules for natural languages                                                                        |
+| Axis               | Scope                                                         |
+|--------------------|---------------------------------------------------------------|
+| General principles | General requirements from word choice to document narratives  |
+| Information types  | Text structure and development of ideas                       |
+| Subject domains    | Concepts and terminology for a product or technology          |
+| Text formats       | Format features for concepts and text structures              |
+| Natural languages  | Vocabulary, terminology, and syntax for a natural language    |
 
-In the most straightforward case, an author selects a standard for *information types*, a subject domain, a text format, and a natural language. The author combines the selected standards with Generic Requirements for a Technical Document (GRTD).
+In the most straightforward case, an author selects standards for the relevant *information types*, subject domain, text format, and natural language. The author combines the selected standards with Generic Requirements for a Technical Document (GRTD).
 
 Partial combinations are also possible. An author can omit specialization along any of the axes, provided that the prerequisites of the selected standards are satisfied. In the simplest case, an author can apply GRTD without any specialized standards.
 
-MANUL is not limited to technical writing in English. A standard for a particular natural language specifies the vocabulary, grammatical constructions, and *sentence patterns* appropriate to that language. Congratulations to the non-English-speaking part of the world!
+MANUL is not limited to technical writing in English. Congratulations to the non-English-speaking part of the world!
 
 To assemble a *local standard*, perform the following steps:
 
-1. Read Basic Terms and Definitions and Standard Structure and Extending Standards.
+1. Read *Basic Terms and Definitions* and *Standard Structure and Extending Standards*.
 2. Include GRTD as the root standard.
 3. Select specialized standards along the axes relevant to your documents. Include the prerequisite standards specified in the selected standards.
 4. Develop any missing standards that you need for further specialization.
 5. Customize the selected standards as needed. For information on customization, see Customization of MANUL.
 
-For example, consider a workgroup that produces requirements specifications for back-end systems in Armenian using Markdown. The table below lists the standards the workgroup would combine in its *local standard* and indicates their availability in MANUL.
+### Sample local standard
 
-| Axis                       | Standard                                                                     | Availability    |
-| -------------------------- | ---------------------------------------------------------------------------- | --------------- |
-| General writing principles | Generic Requirements for a Technical Document                                | Available       |
-| Information types          | General-Purpose Information Types and Prescriptive Content Information Types | Available       |
-| Subject domains            | Standard for back-end systems                                                | To be developed |
-| Text formats               | Technical Text Formatting in Markdown                                        | Available       |
-| Natural languages          | Standard for technical writing in Armenian                                   | To be developed |
+The repository contains a sample *local standard*, EN-DEFAULT, for prescriptive and instructive technical texts in English Markdown. EN-DEFAULT includes the following specialized standards:
 
-The workgroup can develop the missing standards or start using a partial combination of the available standards.
+- Information types: Prescriptive Content Information Types (PCIT) and Instructive Content Information Types (ICIT).
+- Natural language: Requirements for Technical Text in English (EN).
+- Text format: Technical Text Formatting in Markdown (FMDN).
+
+Generic Requirements for a Technical Document (GRTD) and General-Purpose Information Types (GPIT) apply through the prerequisite directives in PCIT and ICIT. EN-DEFAULT omits subject-domain specialization.
+
+[EN-DEFAULT local standard][endef]
+
+[endef]: https://github.com/spellbase/ManulOfStyle/blob/master/samples/enDefault/Local_Standard.md
+
+To prepare a *local standard* for CLI requirement specifications in English Markdown, an author can add Command Line Interface (DCLI).
 
 ## Customization of MANUL
 
-MANUL is organized as a hierarchy of standards. A standard at a further level of the hierarchy can modify the provisions of a superior standard. An author can therefore adapt MANUL to a particular project without editing the superior standards.
+MANUL standards form a hierarchy in which a subordinate standard can modify the provisions of a superior standard without editing it.
 
-A standard at a further level can apply either of the following treatments to an individual *requirement*, *directive*, or example of a superior standard:
+A subordinate standard can modify *requirements*, *directives*, and examples of a superior standard in two ways:
 
-- Redefinition
-- Cancellation
+- **Redefinition:** overrides an inherited entry with an entry having the same identifier.
+- **Cancellation:** declares an entry void.
 
-Redefinition overrides an entry of a superior standard with a replacement entry that has the same identifier. Cancellation declares an entry of a superior standard void. The identifiers enable authors to modify individual provisions without reproducing the entire superior standard.
+A subordinate standard can extend a superior standard by associating additional content with an *extension point* through its identifier. *Extension points* themselves cannot be redefined or cancelled.
 
-An *extension point* identifies where a superior standard can be extended. A standard at a further level can introduce additional content and associate it with the *extension point* by referring to its identifier. *Extension points* themselves cannot be redefined or cancelled.
-
-For instructions on customizing MANUL, see Standard Structure and Extending Standards.
+For instructions on customizing MANUL, see *Standard Structure and Extending Standards*.
 
 ## Application of MANUL
 
-### Ways of Applying MANUL
-
-An author or workgroup can use MANUL directly or use a *local standard* assembled from MANUL. The applicable standards can be used for the following kinds of work:
-
-- Human Writing and Review
-- Agentic Writing and Review
-- Formal Verification Using Linters
-
 ### Human Writing and Review
 
-Technical writers can read the applicable standards and follow their *requirements* when writing technical texts. During a review, a technical writer can check the text against individual *requirements*. A review comment can identify a violation by the identifier of the violated *requirement*.
+Technical writers follow the *requirements* when writing and reviewing texts. Review comments can identify violations by their requirement identifiers.
 
 ### Agentic Writing and Review
 
-The standards selected for a particular project can be packaged into a skill for an AI writing agent. The same standards can guide the agent when generating text and provide criteria for checking the text.
-
 To prepare a skill for an AI writing agent, perform the following steps:
 
-1. Assemble a *local standard* for the technical texts the agent will generate or review.
-2. Include the selected standards, their prerequisite standards, and their customizations in the skill. Use a skill format supported by the agent.
-3. Instruct the agent to apply the *requirements* of the *local standard* when generating text.
-4. Instruct the agent to check the text against the *requirements* of the *local standard*. Specify that the agent must identify the violated *requirements* by their identifiers when reporting violations.
+1. Assemble a *local standard* for the texts the agent will generate or review.
+2. Include the standards, their prerequisites, and customizations in the skill.
+3. Instruct the agent to apply the *requirements* when generating and reviewing texts and to identify violated *requirements* by their identifiers.
 
-The resulting skill enables the agent to use the same writing standard as the technical writers in the workgroup.
+As an alternative to packaging a skill, an author can supply the chatbot with the *local standard* and provide access to all the standards it references, including their prerequisites.
 
 ### Formal Verification Using Linters
 
-*Requirements* that can be checked formally provide a basis for linter rules. A technical communication engineer can implement a linter rule for an applicable MANUL *requirement* and associate the rule with the *requirement identifier*. A linter can then report a violation using the same identifier a human reviewer or AI agent would use.
+Technical communication engineers can implement linter rules for formally verifiable *requirements*. Linters can report violations using the corresponding requirement identifiers.
 
 ## Development of MANUL
 
-MANUL is a work in progress, but technical writers and technical communication engineers can start applying the existing standards now. Anyone is welcome to improve MANUL by refining its existing standards or contributing new standards.
+MANUL is a work in progress. Anyone is welcome to apply the existing standards, improve their *requirements*, and contribute new standards.
